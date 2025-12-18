@@ -1,0 +1,1 @@
+currentBoard = create_board(length=50,width=50,density=0.5,plot=True)
